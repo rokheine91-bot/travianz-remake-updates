@@ -1,0 +1,17 @@
+{
+    "latest":  "0.10.18",
+    "notes":  "Smarter AI rulers that keep growing, at half the thinking cost.\n- AI rulers no longer fall behind at the start (in Travian a gap at the start only grows):\n  - their own building orders never push the fields back - the next field always comes first, their buildings in\n    between; a ruler 5 % behind the rulers who started with him gets the sound first steps before his own goals;\n  - no more \"manual\" economy for the thinking rulers (the two who used it ended with half the fields);\n  - they always keep a minimum army, the one a scripted ruler of their kind trains, and a ruler who is being\n    farmed keeps a cranny, a wall and defenders whatever his own plan says;\n  - a ruler whose kind raids keeps raiders in his training, so his hands can run farms again;\n  - a gold reserve is capped at what the danger calls for: the rest goes into growth (Plus, bonuses, NPC, finish now);\n  - settlers ordered without the resources now say what is missing and how long it takes.\n- Defence calls wake only the allies who can really help; any member may tell the alliance why he did not come.\n- Thinking cost about halved: a look with nothing new to decide is skipped (at least one look an hour, never in a\n  war), quiet looks every 40 game minutes, and each look reads only what is new since the last one.\n- Measured in a 48-hour test world (4 AI rulers against their scripted twins): the AI rulers ended ahead in\n  production (+15 %), fields (+17 %), population (+18 %) and villages, at 0.63 % of the week instead of 1.33 %.",
+    "files":  [
+                  {
+                      "name":  "TravianzRemake-game.zip",
+                      "size":  144988750,
+                      "sha256":  "f1b6365a6f0679854a2609828569e685285429f80a84a7ee55ba0d7042d5f1ae",
+                      "url":  "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.10.18/TravianzRemake-game.zip",
+                      "parts":  [
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.10.18/TravianzRemake-game.zip.part00",
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.10.18/TravianzRemake-game.zip.part01"
+                                ]
+                  }
+              ],
+    "sig":  "xzc3AgfO2qLWD1DABuX5pcnaHgd88mFGLxxSGixOfvBTvnagHGIx3FGhkmgzeLPQ4a/TgmLllnHuvagSlSR0Bw=="
+}

@@ -1,0 +1,17 @@
+{
+    "latest":  "0.11.1",
+    "notes":  "Pushovers that recover, a sharper battle simulation and cheaper AI thinking.\n- Pushovers: twice as many in a new world (100). A pushover who is raided too hard gets nervous: he hides his stock in\n  his fields or trains a few defenders, and opens up again once things calm down. Farms that recover instead of\n  locking up for good. (LAN server switch: live.pushoverPressure in server.json, can change while the world runs.)\n- Your letters: minor, script, pushover and follower rulers always answer you with Sonnet, whatever model they think\n  with (live.talkModel), so the minor rulers can think with Haiku at half the cost.\n- Battle simulation: a report where every scout died no longer reads as an empty village, and a defending hero the\n  scouts saw is counted. Bold hits (\"nerve\") removed for good.\n- Thinking rulers: dead scouts carry the playbook warning; the rules say where a Great Warehouse and Great Granary may\n  stand; the idle-army brief shows how nearby alliances answered raids on their members.\n- Server setting for the length of a ruler\u0027s thoughts (live.thoughtWords, 120 words as before).\n- Measured on 12 test worlds plus 6 never-tuned ones: pressure with 100 pushovers keeps the AI rulers level with before.\n- LAN server switches for features still being tested, all off: oasis regrowth on the daily clock, AI rulers farming oases, inactive pushovers, raiders that must pay their way. Each can be switched on later while the world runs.",
+    "files":  [
+                  {
+                      "name":  "TravianzRemake-game.zip",
+                      "size":  163423162,
+                      "sha256":  "08b3edb2c68686b2d759bd07d02fe0a8cc76c7bc84bff5bc332db6656ea81e97",
+                      "url":  "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.1/TravianzRemake-game.zip",
+                      "parts":  [
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.1/TravianzRemake-game.zip.part00",
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.1/TravianzRemake-game.zip.part01"
+                                ]
+                  }
+              ],
+    "sig":  "ScSmevL/eMOvYJry6x4KJYs0dWekzKEuWZQffqd+e/mnmvxr5W61ZF1eEtYmrdn30gX40xsdRA1+iKg58lcuCg=="
+}

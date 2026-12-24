@@ -1,0 +1,19 @@
+{
+    "latest":  "0.11.3",
+    "notes":  "A fix for big worlds that suddenly got slow.\n- Long-running worlds stay fast: once a world had collected a lot of public history, every new entry in the log copied\n  the whole log again and everything took several times longer. A world that is already slow recovers when it is loaded\n  with this version. Nothing in the world is lost or changed.\n- New worlds: the fast start (30x) now lasts exactly 24 game hours, then the world goes to 20x. Until now it ended with\n  the first war or conquest between any two rulers. Worlds that are already running keep the old rule.\n  (LAN server: newWorld.fastHours in server.json, 24 by default.)\n- Two AI experiments are included but switched off; they change nothing in the game.",
+    "files":  [
+                  {
+                      "name":  "TravianzRemake-game.zip",
+                      "size":  326212298,
+                      "sha256":  "67ce003f0fb0f8499ebd88d8ec61db767abd5468c2733690094fca9e9e576c55",
+                      "url":  "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.3/TravianzRemake-game.zip",
+                      "parts":  [
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.3/TravianzRemake-game.zip.part00",
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.3/TravianzRemake-game.zip.part01",
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.3/TravianzRemake-game.zip.part02",
+                                    "https://raw.githubusercontent.com/rokheine91-bot/travianz-remake-updates/main/files/0.11.3/TravianzRemake-game.zip.part03"
+                                ]
+                  }
+              ],
+    "sig":  "HBDEu2jlZCfHTAm/h6FJA7imWh5OjFB5UUaPh+pqaQ+IpkcwDhk/G3hq62ulKdtoSY/KEr9g9px/PaBEe1UYCg=="
+}
